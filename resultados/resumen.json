@@ -1,0 +1,10 @@
+{
+  "audios_evaluados": 299,
+  "minutos_audio": 47.6,
+  "WER_global": 0.0574,
+  "CER_global": 0.0274,
+  "F1_sentimiento_texto": 1.0,
+  "F1_sentimiento_audio": 0.9853,
+  "F1_aspecto_texto": 1.0,
+  "F1_aspecto_audio": 0.997
+}

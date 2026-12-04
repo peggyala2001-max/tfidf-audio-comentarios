@@ -1,0 +1,9 @@
+﻿archivo,transcripcion,sentimiento,p_sent,aspecto,p_asp,sentimiento_esperado,aspecto_esperado
+EXT-01.flac,El profesor explicó todo con mucha paciencia y los ejemplos fueron clarísimos.,positivo,0.9477477921266503,explicaciones,0.8051006664706274,positivo,explicaciones
+EXT-02.flac,"La plataforma se caía cada vez que intentaba subir mi tarea, fue muy frustrante.",negativo,0.4871401829659467,plataforma,0.912013443753537,negativo,plataforma
+EXT-03.flac,Me hubiera gustado tener más ejercicios prácticos para reforzarlo aprendido.,negativo,0.7858008108999318,ejercicios,0.9111762364712455,negativo,ejercicios
+EXT-04.flac,Los materiales de lectura estaban actualizados y fueron muy útiles para el examen.,negativo,0.6191490926717258,materiales,0.7477296412027168,positivo,materiales
+EXT-05.flac,La evaluación final no tenía relación con lo que vimos en clase.,positivo,0.4596250572147819,evaluacion,0.9256694453029952,negativo,evaluacion
+EXT-06.flac,Las clases se dictaron en el horario previsto y se usó el aula virtual para las entregas.,neutro,0.8558478882346214,plataforma,0.9496083115697739,neutro,plataforma
+EXT-07.flac,Los vídeos del curso de PAISA-AN me ayudaron a entender las funciones.,positivo,0.5920492176694339,materiales,0.6782491690931535,positivo,materiales
+EXT-08.flac,"No entendí las explicaciones sobre bases de datos, fueron demasiado rápidas.",negativo,0.6444343319750029,explicaciones,0.9031441144836238,negativo,explicaciones

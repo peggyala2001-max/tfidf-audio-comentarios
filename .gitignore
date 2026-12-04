@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Credenciales locales: nunca se publican
+env
+.env
+# Material de trabajo que no forma parte de la entrega
+practica.ipynb
+informe/capturas/
+informe/notebook_ejecutado.html
+~$*

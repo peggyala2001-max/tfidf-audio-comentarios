@@ -1,0 +1,11 @@
+configuracion,tarea,F1_validacion,F1_texto,F1_audio,F1_audio_dificil,segundos_entrenamiento
+Palabras + Regresión Logística (original),sentimiento,1.0,1.0,0.9871393207018917,0.9759701345908244,0.5383940000028815
+Palabras + Regresión Logística (original),aspecto,1.0,1.0,0.9970002757099532,0.9898247597512718,0.5617338000156451
+Palabras + SVM lineal,sentimiento,1.0,1.0,0.9900868137966183,0.9847604287743769,0.6053581000014674
+Palabras + SVM lineal,aspecto,1.0,1.0,0.9970002757099532,0.9898247597512718,0.6164672000159044
+Palabras + Naive Bayes (Complement),sentimiento,1.0,1.0,0.9802035229013271,0.9525252525252524,0.4264876000233926
+Palabras + Naive Bayes (Complement),aspecto,1.0,1.0,0.9899762125957345,0.9628879781420764,0.5842834000068251
+Caracteres 3-5 + Regresión Logística,sentimiento,1.0,1.0,0.9859986504723347,0.9600732600732601,2.4000376999902073
+Caracteres 3-5 + Regresión Logística,aspecto,1.0,1.0,1.0,1.0,2.147423800022807
+Palabras ∪ caracteres + Regresión Logística,sentimiento,1.0,1.0,0.9859986504723347,0.9687830687830687,2.9247918000037316
+Palabras ∪ caracteres + Regresión Logística,aspecto,1.0,1.0,1.0,1.0,2.879449100000784

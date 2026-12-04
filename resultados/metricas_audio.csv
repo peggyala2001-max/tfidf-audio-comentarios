@@ -1,0 +1,5 @@
+tarea,entrada,exactitud,F1_macro
+sentimiento,texto original,1.0,1.0
+sentimiento,audio → Whisper small,0.9832775919732442,0.9852601313850018
+aspecto,texto original,1.0,1.0
+aspecto,audio → Whisper small,0.9966555183946488,0.9970002757099532
